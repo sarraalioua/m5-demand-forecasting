@@ -1,0 +1,10 @@
+margin,holding_rate,ranking
+0.15,0.1,lgbm < ensemble < autoets < ma28 < snaive
+0.15,0.25,lgbm < ensemble < autoets < ma28 < snaive
+0.15,0.4,lgbm < ensemble < autoets < ma28 < snaive
+0.3,0.1,lgbm < ensemble < ma28 < autoets < snaive
+0.3,0.25,lgbm < ensemble < autoets < ma28 < snaive
+0.3,0.4,lgbm < ensemble < autoets < ma28 < snaive
+0.5,0.1,lgbm < ensemble < ma28 < autoets < snaive
+0.5,0.25,lgbm < ensemble < ma28 < autoets < snaive
+0.5,0.4,lgbm < ensemble < autoets < ma28 < snaive

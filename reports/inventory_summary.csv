@@ -1,0 +1,6 @@
+model,avg_inventory_value_at_95pct_fill,best_z,fill_rate_at_best_z,total_cost_at_best_z,inventory_vs_snaive_%,cost_vs_snaive_%
+snaive,148681.421,2.5,0.965,7559.339,0.0,0.0
+ma28,144887.397,3.0,0.969,7376.601,-2.552,-2.417
+autoets,137671.662,2.75,0.967,7327.561,-7.405,-3.066
+lgbm,122569.382,3.0,0.977,6342.2,-17.562,-16.101
+ensemble,126615.27,3.0,0.974,6725.105,-14.841,-11.036
